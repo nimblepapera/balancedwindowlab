@@ -35,20 +35,35 @@ void fibonacci_sum() {
     (void)acc;
 }
 
+void xor_checksum() {
+    int values[4] = {12, 7, 25, 40};
+    int checksum = 0;
+    for (int i = 0; i < 4; ++i) checksum ^= values[i];
+    (void)checksum;
+}
+
+void center_digit() {
+    int n = 98765;
+    int digits = 0;
+    int temp = n;
+    while (temp > 0) { digits += 1; temp /= 10; }
+    for (int i = 1; i < digits / 2; ++i) n /= 10;
+    int center = n % 10;
+    (void)center;
+}
+
 extern "C" int clever_cove();
-extern "C" void verdant_bridge();
-extern "C" void brisk_marble();
-extern "C" void subtle_boulder();
-extern "C" void ivory_spruce();
+extern "C" void vivid_kite();
+extern "C" void serene_marble();
 
 int main() {
     half_value();
     shift_right();
     count_bits();
     fibonacci_sum();
-    verdant_bridge();
-    brisk_marble();
-    subtle_boulder();
-    ivory_spruce();
+    xor_checksum();
+    center_digit();
+    vivid_kite();
+    serene_marble();
     return clever_cove();
 }
