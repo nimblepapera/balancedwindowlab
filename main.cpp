@@ -52,9 +52,24 @@ void center_digit() {
     (void)center;
 }
 
+void arithmetic_sum() {
+    int first = 3, diff = 4, count = 9;
+    int last = first + diff * (count - 1);
+    int total = (first + last) * count / 2;
+    (void)total;
+}
+
+void average_values() {
+    int values[3] = {12, 18, 24};
+    int total = values[0] + values[1] + values[2];
+    int average = total / 3;
+    (void)average;
+}
+
 extern "C" int clever_cove();
-extern "C" void vivid_kite();
-extern "C" void serene_marble();
+extern "C" void lunar_prism();
+extern "C" void clever_lantern();
+extern "C" void ivory_delta();
 
 int main() {
     half_value();
@@ -63,7 +78,10 @@ int main() {
     fibonacci_sum();
     xor_checksum();
     center_digit();
-    vivid_kite();
-    serene_marble();
+    arithmetic_sum();
+    average_values();
+    lunar_prism();
+    clever_lantern();
+    ivory_delta();
     return clever_cove();
 }
