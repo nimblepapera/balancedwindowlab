@@ -66,10 +66,24 @@ void average_values() {
     (void)average;
 }
 
+void binomial_small() {
+    int n = 6, k = 2;
+    int result = 1;
+    for (int i = 1; i <= k; ++i) result = result * (n - k + i) / i;
+    (void)result;
+}
+
+void min_of_two() {
+    int a = 33, b = 57;
+    int m = (a < b) ? a : b;
+    (void)m;
+}
+
 extern "C" int clever_cove();
-extern "C" void lunar_prism();
-extern "C" void clever_lantern();
-extern "C" void ivory_delta();
+extern "C" void swift_signal();
+extern "C" void gentle_beacon();
+extern "C" void gentle_thicket();
+extern "C" void clever_fjord();
 
 int main() {
     half_value();
@@ -80,8 +94,11 @@ int main() {
     center_digit();
     arithmetic_sum();
     average_values();
-    lunar_prism();
-    clever_lantern();
-    ivory_delta();
+    binomial_small();
+    min_of_two();
+    swift_signal();
+    gentle_beacon();
+    gentle_thicket();
+    clever_fjord();
     return clever_cove();
 }
